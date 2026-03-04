@@ -1,0 +1,14 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires des éditeurs
+.vscode/
+.idea/
+*.swp
+
+# Fichiers de log
+*.log
+
+# Si vous avez des fichiers de config sensibles (ex: mdp BDD différents en prod)
+# config.php
